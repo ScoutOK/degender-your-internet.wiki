@@ -1,0 +1,1 @@
+[Word2Vec](https://deeplearning4j.org/word2vec)
