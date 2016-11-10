@@ -6,3 +6,5 @@
 [Firebase Chrome Extension Starting Point](https://github.com/firebase/quickstart-js/tree/master/auth/chromextension)
 
 [Manifest File Format](https://developer.chrome.com/extensions/manifest)
+
+[Chrome Extensions Overview](https://developer.chrome.com/extensions/overview)
