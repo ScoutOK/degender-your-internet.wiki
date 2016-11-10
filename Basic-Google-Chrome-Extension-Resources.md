@@ -8,3 +8,5 @@
 [Manifest File Format](https://developer.chrome.com/extensions/manifest)
 
 [Chrome Extensions Overview](https://developer.chrome.com/extensions/overview)
+
+[Chrome API](https://developer.chrome.com/extensions/api_index)
