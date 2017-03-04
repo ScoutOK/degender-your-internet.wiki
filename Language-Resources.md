@@ -2,10 +2,10 @@
 
 [Natural Language Processors in Javascript](https://github.com/josephmisiti/awesome-machine-learning#javascript-nlp)
 
-*[Knwl.js](https://github.com/loadfive/Knwl.js)
++[Knwl.js](https://github.com/loadfive/Knwl.js)
 
-*[Retext](https://github.com/wooorm/retext)
++[Retext](https://github.com/wooorm/retext)
 
-*[TextProcessing](https://market.mashape.com/japerk/text-processing/support)
++[TextProcessing](https://market.mashape.com/japerk/text-processing/support)
 
-*[NLP Compromise](https://github.com/nlp-compromise/compromise)
++[NLP Compromise](https://github.com/nlp-compromise/compromise)
