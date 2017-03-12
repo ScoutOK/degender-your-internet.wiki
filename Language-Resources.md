@@ -8,4 +8,4 @@
 
 * [TextProcessing](https://market.mashape.com/japerk/text-processing/support)
 
-* [NLP Compromise](https://github.com/nlp-compromise/compromise)
+* [NLP Compromise](https://github.com/nlp-compromise/compromise) <-- as does this one?
