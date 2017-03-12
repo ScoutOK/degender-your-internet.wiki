@@ -4,7 +4,7 @@
 
 * [Knwl.js](https://github.com/loadfive/Knwl.js)
 
-* [Retext](https://github.com/wooorm/retext)
+* [Retext](https://github.com/wooorm/retext) <-- this one looks promising?
 
 * [TextProcessing](https://market.mashape.com/japerk/text-processing/support)
 
