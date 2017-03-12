@@ -10,4 +10,4 @@
 
 * [NLP Compromise](https://github.com/nlp-compromise/compromise) <-- as does this one?
 
-** [Tagger] (http://nlp-compromise.github.io/website/browse/tagger.html)
+* [Tagger] (http://nlp-compromise.github.io/website/browse/tagger.html)
